@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solomon Hassan - Mechatronics Engineer</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+    <!-- AI Assistant Chatbot -->
+    <div class="ai-assistant">
+        <div class="chatbot-container" id="chatbotContainer">
+            <div class="chatbot-header">
+                <h6><i class="fas fa-robot me-2"></i>Portfolio Assistant</h6>
+                <button class="btn-close btn-close-white" id="closeChatbot"></button>
+            </div>
+            <div class="chatbot-messages" id="chatbotMessages">
+                <div class="message bot-message">
+                    <div class="message-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="message-content">
+                        <p>Hello! I'm your AI portfolio assistant. I can answer questions about Solomon's skills,
+                            projects, experience, and provide advice based on his portfolio information. How can I help
+                            you today?</p>
+                    </div>
+                </div>
+            </div>
+            <div class="chatbot-input">
+                <input type="text" id="chatbotInput" placeholder="Ask about Solomon's work or seek advice...">
+                <button id="sendMessage"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+        <button class="chatbot-toggle" id="chatbotToggle">
+            <i class="fas fa-robot"></i>
+        </button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Hassan</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials">Testimonials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <h1>Solomon Hassan</h1>
+            <h2>Mechatronics Engineer</h2>
+            <p class="mt-4" align="justify">Hardworking and detail-oriented engineer with hands-on experience in maintenance,
+                problem-solving, and technical drafting. Passionate about product development and project engineering.
+            </p>
+            <div class="mt-5">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-outline-light">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="row align-items-center">
+                <div class="col-lg-4 text-center">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Solomon Hassan" class="profile-image">
+                </div>
+                <div class="col-lg-8">
+                    <h3>Education</h3>
+                    <p><strong>Master of Science (MSc), Mechatronics Engineering</strong> (2023 – 2024)<br>
+                        Ashesi University | Berekuso, Eastern Region, Ghana</p>
+
+                    <p><strong>Master of Advanced Studies (MAS), Mechatronics Engineering</strong> (2022)<br>
+                        ETH Zürich | Rämistrasse 101, 8092 Zürich, Switzerland</p>
+
+                    <p><strong>Bachelor of Science (BSc), Mechanical Engineering</strong> (2017 – 2021)<br>
+                        University of Mines and Technology | Tarkwa, Western Region, Ghana</p>
+
+                    <h3 class="mt-4">Experience</h3>
+                    <p align="justify">Solomon Hassan is a mechanical engineer with 5+ years of experience in
+                        maintenance and technical design. Currently a Junior Maintenance Engineer at HPW fresh and dry
+                        Ltd, he maintains industrial equipment and uses data analytics to optimize performance.
+                        Previously, he completed a 3-month Maintenance Technician Internship at the same company and a
+                        2-month Draftsman Internship at GRO Oilfield Alliance, where he created technical drawings and
+                        ensured ISO 14001 compliance.</p>
+
+                    <h3 class="mt-4">Philosophy</h3>
+                    <p align="justify">I believe great design balances form, function, and manufacturability. Every project is an
+                        opportunity to create something meaningful and sustainable.</p>
+
+                    <h3 class="mt-4">Core Skills</h3>
+                    <div class="mt-3">
+                        <span class="skill-badge">AutoCAD</span>
+                        <span class="skill-badge">MATLAB</span>
+                        <span class="skill-badge">Python</span>
+                        <span class="skill-badge">3D Printing</span>
+                        <span class="skill-badge">CNC Machining</span>
+                        <span class="skill-badge">FEA Analysis</span>
+                        <span class="skill-badge">Graph Neural Networks</span>
+                        <span class="skill-badge">SolidWorks & CAD Design</span>
+                        <span class="skill-badge">Prototyping & Testing</span>
+                        <span class="skill-badge">Materials Selection</span>
+                        <span class="skill-badge">Product Development</span>
+                        <span class="skill-badge">Design for Manufacturing</span>
+                        <span class="skill-badge">FEA & Simulation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2 class="section-title">Projects & Research</h2>
+            <p class="text-center mb-5">A selection of my academic and research projects showcasing innovative solutions
+            </p>
+
+            <div class="row">
+                <!-- Project 1 -->
+                <div class="col-md-4">
+                    <a href="project-details.html" class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                alt="Graph Neural Networks Research">
+                            <div class="project-overlay">
+                                <div class="project-overlay-content">
+                                    <h5>View Project Details</h5>
+                                    <p>Click to see the complete project case study</p>
+                                    <span class="btn btn-light">Learn More</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Graph Neural Networks for Mechanics</h5>
+                            <p class="card-text">Comparative study of GNNs for solving mechanics problems, motivated by
+                                improving efficiency and scalability beyond traditional FEA methods.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">Research</span>
+                                <span class="project-tag">GNN</span>
+                                <span class="project-tag">FEA</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="col-md-4">
+                    <a href="project-details.html" class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                alt="Trench Crossing Robot">
+                            <div class="project-overlay">
+                                <div class="project-overlay-content">
+                                    <h5>View Project Details</h5>
+                                    <p>Click to see the complete project case study</p>
+                                    <span class="btn btn-light">Learn More</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Trench Crossing Robot</h5>
+                            <p class="card-text">Developed a trench crossing robot as part of a team, serving as CAD
+                                designer and 3D Printing & Assembly Specialist.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">Robotics</span>
+                                <span class="project-tag">CAD Design</span>
+                                <span class="project-tag">3D Printing</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="col-md-4">
+                    <a href="project-details.html" class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                alt="IoT Hydroponics System">
+                            <div class="project-overlay">
+                                <div class="project-overlay-content">
+                                    <h5>View Project Details</h5>
+                                    <p>Click to see the complete project case study</p>
+                                    <span class="btn btn-light">Learn More</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Vertical IoT Hydroponics System</h5>
+                            <p class="card-text">Designed the structure of a vertical IoT hydroponics system for a
+                                design challenge project at Ashesi University.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">IoT</span>
+                                <span class="project-tag">Hydroponics</span>
+                                <span class="project-tag">Sustainable Design</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title">Client Testimonials</h2>
+            <p class="text-center mb-5">What clients and colleagues say about working with me</p>
+
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"John's attention to detail and innovative approach to mechanical design transformed our
+                                product. His work on the optical device exceeded our expectations."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80"
+                                alt="Sarah Johnson">
+                            <div>
+                                <h5>Sarah Johnson</h5>
+                                <p>CEO, OptiTech Solutions</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"The industrial gear system John designed has significantly improved our machinery's
+                                efficiency. His expertise in FEA analysis helped us avoid costly design flaws."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80"
+                                alt="Michael Chen">
+                            <div>
+                                <h5>Michael Chen</h5>
+                                <p>Engineering Director, HeavyMach Inc.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Working with John on our sustainable product line was a game-changer. His material
+                                selection expertise and design thinking resulted in award-winning products."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80"
+                                alt="Emily Rodriguez">
+                            <div>
+                                <h5>Emily Rodriguez</h5>
+                                <p>Product Manager, EcoHome</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Let's Connect</h2>
+            <p class="text-center mb-5">Interested in collaborating or have a project in mind? I'd love to hear from
+                you.</p>
+
+            <div class="row">
+                <!-- Contact Information -->
+                <div class="col-lg-6">
+                    <div class="contact-details">
+                        <h5>Email</h5>
+                        <p>solomonhassan096@gmail.com</p>
+
+                        <h5 class="mt-4">Phone</h5>
+                        <p>(+233)-572220408</p>
+
+                        <h5 class="mt-4">Address</h5>
+                        <p>WS-638-0381, Apremdo, Western Region, Ghana</p>
+
+                        <h5 class="mt-4">LinkedIn</h5>
+                        <p>linkedin.com/in/solomon-hassan-510453186</p>
+                    </div>
+                    <p class="mt-4">Available for engineering projects and research collaborations</p>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="col-lg-6">
+                    <div class="contact-form">
+                        <!-- Replace YOUR_FORMSPREE_ENDPOINT with your actual Formspree endpoint -->
+                        <form id="contactForm" action="https://formspree.io/f/mgvnlzjb" method="POST">
+                            <div class="mb-3">
+                                <input type="text" class="form-control" id="name" name="name" placeholder="Your Name"
+                                    required>
+                            </div>
+                            <div class="mb-3">
+                                <input type="email" class="form-control" id="email" name="email"
+                                    placeholder="Your Email" required>
+                            </div>
+                            <div class="mb-3">
+                                <input type="text" class="form-control" id="subject" name="subject"
+                                    placeholder="Subject">
+                            </div>
+                            <div class="mb-3">
+                                <textarea class="form-control" id="message" name="message" rows="5"
+                                    placeholder="Your Message" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100" id="submitBtn">
+                                <span class="submit-text">Send Message</span>
+                                <span class="loading-text d-none">
+                                    <span class="spinner-border spinner-border-sm" role="status"
+                                        aria-hidden="true"></span>
+                                    Sending...
+                                </span>
+                            </button>
+                        </form>
+                        <div id="formMessage" class="mt-3"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="social-icons mb-3">
+                <a href="https://www.linkedin.com/in/solomon-hassan-510453186/"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+            <p>© 2024 Solomon Hassan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script2.js"></script>
+</body>
+
+</html>
